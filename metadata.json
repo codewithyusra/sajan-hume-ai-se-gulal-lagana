@@ -1,0 +1,7 @@
+{
+  "name": "Holi Face Filter",
+  "description": "A mobile-friendly web app that applies a festive Holi gulal filter to your cheeks using real-time face tracking.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
